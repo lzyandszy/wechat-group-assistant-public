@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.wechat-listener/
+runtime/
+dist/
+*.exe
+*.exe.config
+*.log
+*.dpapi
+.env
+.env.*
+connection.txt
+target.txt
+@AutomationLog.txt
